@@ -635,12 +635,13 @@ export const projectsData: Project[] = [
   },
   {
     id: 300,
-    title: "Thaniya Brand Portfolio & Showcase",
+    title: "Thaniya Technologies: Brand Portfolio & Showcase",
     thumbnail: "https://opengraph.githubassets.com/1/ManishRShetty/thaniya",
     description: "Responsive corporate brand portfolio and service engagement portal featuring fluid page transitions and contact forms.",
     type: 'project',
     priority: 38,
     stack: ["Next.js", "Tailwind CSS", "Framer Motion"],
+    liveDemoUrl: "https://thaniyatech.com",
     codeUrl: "https://github.com/ManishRShetty/thaniya.git",
     caseStudy: {
       problem: "Enterprise services companies need high-trust, fast-loading digital showcase portals to convert prospective clients.",

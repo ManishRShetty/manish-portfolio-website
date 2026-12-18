@@ -43,20 +43,26 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
     uxFocus: 'UI/UX & Frontend Lead — bilingual (EN/KN) editorial portal, dark/light themes & news discovery',
   },
   {
-    match: 'toadui',
+    match: 'thaniya',
     rank: 3,
+    category: 'Production & Client',
+    uxFocus: 'Corporate brand showcase with fluid page transitions & conversion-focused layout',
+  },
+  {
+    match: 'toadui',
+    rank: 4,
     category: 'Design Systems',
     uxFocus: 'Composable component primitives, atmospheric theme modes & keyboard-first accessibility',
   },
   {
     match: 'trailbit',
-    rank: 4,
+    rank: 5,
     category: 'Design Systems',
     uxFocus: 'Progressive disclosure, crisp typographic hierarchy & frictionless multi-step flows',
   },
   {
     match: 'tracelab',
-    rank: 5,
+    rank: 6,
     category: 'Motion & WebGL',
     uxFocus: 'OGL WebGL Aurora fragment shaders & synchronized live algorithm tracing',
   },
@@ -69,13 +75,13 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
   // },
   {
     match: 'webp wizard',
-    rank: 6,
+    rank: 7,
     category: 'Interactive Apps',
     uxFocus: 'Zero-upload drag-and-drop media studio with real-time visual compression feedback',
   },
   {
     match: 'candlecrush',
-    rank: 7,
+    rank: 8,
     category: 'Interactive Apps',
     uxFocus: 'Gamified financial chart interface with responsive feedback & pixel-art flair',
   },
@@ -87,7 +93,7 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
   // },
   {
     match: 'atlast',
-    rank: 8,
+    rank: 9,
     category: 'Interactive Apps',
     uxFocus: 'Cyber-command geospatial UI with interactive Leaflet maps & SSE clue streaming',
   },
@@ -105,15 +111,9 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
   // },
   {
     match: 'aqualedger',
-    rank: 9,
+    rank: 10,
     category: 'Interactive Apps',
     uxFocus: 'Offline-first coastal PWA prototype designed for low-connectivity field usability',
-  },
-  {
-    match: 'thaniya brand portfolio',
-    rank: 10,
-    category: 'Production & Client',
-    uxFocus: 'Client brand showcase with fluid page transitions & conversion-focused layout',
   },
   // {
   //   match: 'foodfilm',
