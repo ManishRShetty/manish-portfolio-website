@@ -32,7 +32,7 @@ export const projectsData: Project[] = [
   {
     id: 10,
     title: "AtLast: The Infinite, Self-Validating Trivia Engine",
-    thumbnail: "/projects/atlas-agents/atlastcover.webp",
+    thumbnail: "/projects/atlas-agents/title.jpg",
     description: "An autonomous, multi-agent content generation engine with adversarial LLM-as-judge fact-checking and sub-second Redis queueing.",
     type: 'project',
     priority: 2,
@@ -43,7 +43,12 @@ export const projectsData: Project[] = [
       problem: "Static question databases scale poorly and fail to adapt to player skill, while generative LLMs suffer from unverified hallucinations.",
       solution: "Architected a stateful LangGraph DAG decoupling generation from adversarial verification. Node A synthesizes clues, while Node B cross-references search APIs (Tavily). Pre-generates batches into tiered Redis queues.",
       impact: "Eliminated generative hallucinations and slashed user-facing delivery latency from ~4.2s to sub-100ms with predictive caching.",
-      screenshots: ["/projects/atlas-agents/atlastagentscover.webp"]
+      screenshots: [
+        "/projects/atlas-agents/title.jpg",
+        "/projects/atlas-agents/briefing.jpg",
+        "/projects/atlas-agents/handoff.jpg",
+        "/projects/atlas-agents/command.jpg"
+      ]
     }
   },
   {
