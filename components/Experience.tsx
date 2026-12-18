@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion, Variants } from 'framer-motion';
+import { SHOW_STARTUP_BRANDING } from '@/lib/site-config';
 
 // --- Leadership & Engineering data ---
 const workExperienceData = [
@@ -71,6 +72,10 @@ const lineVariant: Variants = {
 };
 
 export const WorkExperience: React.FC = () => {
+  const visibleExperience = SHOW_STARTUP_BRANDING
+    ? workExperienceData
+    : workExperienceData.filter((job) => !job.company.toLowerCase().includes('siranta'));
+
   return (
     <section id="experience" className="py-32 bg-black text-white px-6 overflow-hidden">
       <motion.div
@@ -86,13 +91,15 @@ export const WorkExperience: React.FC = () => {
             variants={itemBlurVariant}
             className="text-4xl md:text-6xl font-bold tracking-tighter text-white mb-6"
           >
-            Leadership & Engineering
+            {SHOW_STARTUP_BRANDING ? 'Leadership & Engineering' : 'Work Experience'}
           </motion.h2>
           <motion.p
             variants={itemBlurVariant}
             className="text-neutral-400 text-lg max-w-xl leading-relaxed"
           >
-            Founding leadership and systems engineering: building and shipping infrastructure for agentic AI.
+            {SHOW_STARTUP_BRANDING
+              ? 'Founding leadership and systems engineering: building and shipping infrastructure for agentic AI.'
+              : 'Internships, client delivery, and production software engineering across web, AI, and design systems.'}
           </motion.p>
         </div>
 
@@ -105,7 +112,7 @@ export const WorkExperience: React.FC = () => {
           />
 
           <div className="space-y-16">
-            {workExperienceData.map((job, index) => (
+            {visibleExperience.map((job, index) => (
               <motion.div
                 key={index}
                 variants={itemBlurVariant}

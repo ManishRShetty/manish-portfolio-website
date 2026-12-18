@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion, Variants } from 'framer-motion';
 import { Download, ArrowRight, Github } from 'lucide-react';
+import { SHOW_STARTUP_BRANDING } from '@/lib/site-config';
 
 // --- Physics Engine (Consistent with About Section) ---
 const springPhysics = { type: "spring", stiffness: 100, damping: 20 } as const;
@@ -63,20 +64,26 @@ export const Hero: React.FC = () => {
           className="text-2xl md:text-3xl font-medium text-transparent bg-clip-text bg-gradient-to-br from-white to-white/60 mb-8"
           variants={itemBlurVariant}
         >
-          Building{' '}
-          <a
-            href="https://siranta.vercel.app"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center align-middle"
-          >
-            <img
-              src="/siranta/siranta-white.svg"
-              alt="Siranta AI"
-              className="w-26 h-7 object-contain mb-3 mr-2"
-            />
-          </a>
-          Engineering zero-trust memory and context infrastructure for autonomous agents.
+          {SHOW_STARTUP_BRANDING ? (
+            <>
+              Building{' '}
+              <a
+                href="https://siranta.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center align-middle"
+              >
+                <img
+                  src="/siranta/siranta-white.svg"
+                  alt="Siranta AI"
+                  className="w-26 h-7 object-contain mb-3 mr-2"
+                />
+              </a>
+              Engineering zero-trust memory and context infrastructure for autonomous agents.
+            </>
+          ) : (
+            'AI Product Engineer & Full-Stack Systems Builder.'
+          )}
         </motion.p>
 
         {/* Description: Clean, constrained width for readability */}
@@ -84,7 +91,9 @@ export const Hero: React.FC = () => {
           className="max-w-2xl mx-auto text-lg md:text-xl text-neutral-400 leading-relaxed font-light mb-12"
           variants={itemBlurVariant}
         >
-          Founder, systems engineer, and builder of infrastructure for autonomous AI. I design immutable, auditable memory systems and high-throughput context pipelines that power production-grade agents.
+          {SHOW_STARTUP_BRANDING
+            ? 'Founder, systems engineer, and builder of infrastructure for autonomous AI. I design immutable, auditable memory systems and high-throughput context pipelines that power production-grade agents.'
+            : 'Software engineer specializing in full-stack systems, agentic AI workflows, and high-craft user interfaces. I design and ship scalable web platforms, developer tools, and production-ready applications.'}
         </motion.p>
 
         {/* Action Buttons: Simplified Hierarchy */}
@@ -113,7 +122,7 @@ export const Hero: React.FC = () => {
 
           {/* Secondary Action - GitHub (Ghost) */}
           <motion.a
-            href="https://github.com/siranta-ai"
+            href={SHOW_STARTUP_BRANDING ? 'https://github.com/siranta-ai' : 'https://github.com/ManishRShetty'}
             target="_blank"
             rel="noopener noreferrer"
             whileHover={{ scale: 1.03 }}

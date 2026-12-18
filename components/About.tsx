@@ -5,6 +5,7 @@ import { SiFramer, SiFirebase, SiKubernetes, SiGooglecloud, SiN8N } from "react-
 import { RiTailwindCssFill, RiNextjsFill } from "react-icons/ri";
 import { MdOutlineFileDownload } from "react-icons/md";
 import Link from 'next/link';
+import { SHOW_STARTUP_BRANDING } from '@/lib/site-config';
 
 // --- Minimal React Icon ---
 const ReactIcon = () => (
@@ -96,7 +97,9 @@ export const About: React.FC = () => {
           {/* Text Content */}
           <motion.div className="w-full md:w-2/3 space-y-8" variants={containerVariants}>
             <motion.p variants={itemBlurVariant} className="text-xl md:text-2xl text-neutral-400 font-light leading-relaxed">
-              I'm Manish R. Shetty — founder and systems engineer focused on building infrastructure for autonomous AI. I design and ship low-level primitives that make agentic systems reliable, auditable, and production-ready.
+              {SHOW_STARTUP_BRANDING
+                ? "I'm Manish R. Shetty — founder and systems engineer focused on building infrastructure for autonomous AI. I design and ship low-level primitives that make agentic systems reliable, auditable, and production-ready."
+                : "I'm Manish R. Shetty — a software and AI product engineer focused on building reliable, high-throughput web platforms, agentic workflows, and thoughtful user interfaces."}
             </motion.p>
 
             <motion.p variants={itemBlurVariant} className="text-lg text-neutral-500 leading-relaxed">

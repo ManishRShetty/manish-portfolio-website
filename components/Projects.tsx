@@ -2,6 +2,7 @@ import React, { useState, useRef } from 'react';
 import { motion, AnimatePresence, Variants } from 'framer-motion';
 import { ExternalLink, Github, ChevronDown } from 'lucide-react';
 import type { Project } from '@/types';
+import { SHOW_STARTUP_BRANDING } from '@/lib/site-config';
 
 // --- Props Interface ---
 interface ProjectsProps {
@@ -192,7 +193,10 @@ export const Projects: React.FC<ProjectsProps> = ({ projects, onProjectClick }) 
   const isExpanded = visibleCount > DEFAULT_VIEW_COUNT;
 
   // Sort by priority (lowest number = highest priority), then split products and projects
-  const sorted = [...projects].sort((a, b) => (a.priority ?? 999) - (b.priority ?? 999));
+  const visibleProjects = SHOW_STARTUP_BRANDING
+    ? projects
+    : projects.filter((p) => !p.title.toLowerCase().includes('siranta'));
+  const sorted = [...visibleProjects].sort((a, b) => (a.priority ?? 999) - (b.priority ?? 999));
   const products = sorted.filter((p) => p.type === 'product');
   const projectItems = sorted.filter((p) => p.type !== 'product');
 
@@ -204,7 +208,7 @@ export const Projects: React.FC<ProjectsProps> = ({ projects, onProjectClick }) 
       gridTopRef.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     } else {
       // Logic: Expand
-      setVisibleCount(projects.length);
+      setVisibleCount(visibleProjects.length);
     }
   };
 
@@ -219,10 +223,12 @@ export const Projects: React.FC<ProjectsProps> = ({ projects, onProjectClick }) 
       >
         <div className="text-center mb-12">
           <motion.h2 variants={itemBlurVariant} className="text-4xl md:text-5xl font-bold tracking-tighter mb-4">
-            Engineering Siranta
+            {SHOW_STARTUP_BRANDING ? 'Engineering Siranta' : 'Featured Engineering'}
           </motion.h2>
           <motion.p variants={itemBlurVariant} className="text-neutral-400 text-base md:text-lg max-w-xl mx-auto mb-2">
-            A deep dive into the architecture, context engines, and zero-trust memory systems driving autonomous agents.
+            {SHOW_STARTUP_BRANDING
+              ? 'A deep dive into the architecture, context engines, and zero-trust memory systems driving autonomous agents.'
+              : 'A curated selection of full-stack platforms, agentic AI systems, and interactive web applications.'}
           </motion.p>
         </div>
 
