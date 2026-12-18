@@ -6,7 +6,6 @@ import {
   ArrowUpRight,
   ExternalLink,
   Github,
-  Sparkles,
 } from 'lucide-react';
 import { CaseStudyModal } from '@/components/CaseStudyModal';
 import type { Project } from '@/types';
@@ -239,13 +238,6 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
           initial="hidden"
           animate="visible"
         >
-          <motion.div variants={itemBlurVariant} className="flex justify-center mb-6">
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 bg-white/5 backdrop-blur-md text-xs font-mono text-neutral-300 tracking-wider uppercase">
-              <Sparkles className="w-3.5 h-3.5 text-blue-400" />
-              <span>UI/UX &amp; Frontend Craft</span>
-            </div>
-          </motion.div>
-
           <motion.h1
             variants={itemBlurVariant}
             className="text-5xl sm:text-7xl md:text-8xl font-bold tracking-tighter text-white mb-6"
@@ -527,6 +519,55 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
             </AnimatePresence>
           </motion.div>
         </div>
+      </section>
+
+      {/* Bottom Portfolio CTA */}
+      <section className="py-20 md:py-28 px-6 border-t border-neutral-900">
+        <motion.div
+          className="max-w-4xl mx-auto text-center"
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: '-80px' }}
+          variants={containerVariants}
+        >
+          <motion.p
+            variants={itemBlurVariant}
+            className="text-xs font-mono uppercase tracking-[0.2em] text-neutral-500 mb-4"
+          >
+            Beyond UI/UX
+          </motion.p>
+          <motion.h2
+            variants={itemBlurVariant}
+            className="text-3xl sm:text-5xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-white to-white/65 mb-5"
+          >
+            Explore My Other Engineering Projects
+          </motion.h2>
+          <motion.p
+            variants={itemBlurVariant}
+            className="text-neutral-400 text-base sm:text-lg font-light max-w-xl mx-auto leading-relaxed mb-10"
+          >
+            Dive into my full-stack systems, multi-agent AI pipelines, and distributed backend work
+            across the rest of my portfolio.
+          </motion.p>
+          <motion.div
+            variants={itemBlurVariant}
+            className="flex flex-wrap items-center justify-center gap-4"
+          >
+            <a
+              href="/#projects"
+              className="px-7 py-3.5 bg-white text-black rounded-full font-semibold text-sm tracking-tight hover:bg-neutral-200 transition-colors inline-flex items-center gap-2"
+            >
+              <span>Explore Other Projects</span>
+              <ArrowUpRight className="w-4 h-4" />
+            </a>
+            <a
+              href="/"
+              className="px-7 py-3.5 bg-white/5 border border-white/10 backdrop-blur-sm text-white rounded-full font-medium text-sm tracking-tight hover:bg-white/10 hover:border-white/30 transition-all inline-flex items-center gap-2"
+            >
+              <span>Visit Full Portfolio</span>
+            </a>
+          </motion.div>
+        </motion.div>
       </section>
 
       <AnimatePresence>
