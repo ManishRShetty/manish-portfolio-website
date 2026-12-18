@@ -43,7 +43,7 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
     uxFocus: 'UI/UX & Frontend Lead — bilingual (EN/KN) editorial portal, dark/light themes & news discovery',
   },
   {
-    match: 'thaniya',
+    match: 'thaniya technologies',
     rank: 3,
     category: 'Production & Client',
     uxFocus: 'Corporate brand showcase with fluid page transitions & conversion-focused layout',
@@ -120,6 +120,12 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
     rank: 11,
     category: 'Interactive Apps',
     uxFocus: 'Offline-first coastal PWA prototype designed for low-connectivity field usability',
+  },
+  {
+    match: 'thaniya certificate',
+    rank: 12,
+    category: 'Interactive Apps',
+    uxFocus: 'Split-pane credential studio with live LaTeX template editor & instant PDF preview',
   },
   // {
   //   match: 'foodfilm',

@@ -454,7 +454,7 @@ export const projectsData: Project[] = [
   {
     id: 210,
     title: "Thaniya Certificate Studio: Automated Credential Studio",
-    thumbnail: "https://opengraph.githubassets.com/1/ManishRShetty/Thaniya-Certificate",
+    thumbnail: "/projects/thaniya-certificate/studio.jpg",
     description: "Batch certificate generation studio rendering thousands of high-resolution credentials from spreadsheet rosters directly in-browser.",
     type: 'project',
     priority: 27,
@@ -464,7 +464,10 @@ export const projectsData: Project[] = [
       problem: "Manual generation of hundreds of event certificates causes formatting inconsistencies and heavy administrative delays.",
       solution: "Constructed a client-side compilation pipeline using jsPDF, JSZip, and PapaParse. Ingests CSV rosters and uses Gemini AI to verify recipient citation text.",
       impact: "Compiled and exported thousands of institutional certificates directly in the browser without server GPU overhead.",
-      screenshots: []
+      screenshots: [
+        "/projects/thaniya-certificate/studio.jpg",
+        "/projects/thaniya-certificate/latex-editor.jpg"
+      ]
     }
   },
   {

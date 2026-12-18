@@ -12,7 +12,8 @@ export const metadata: Metadata = {
 const UIUX_INCLUDE_MATCHES = [
   'sparkorama',
   'tulunadu diaries',
-  'thaniya',
+  'thaniya technologies',
+  'thaniya certificate',
   'toadui',
   'trailbit',
   'campus spatial ai',
