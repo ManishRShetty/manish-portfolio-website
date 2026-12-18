@@ -686,22 +686,22 @@ export const projectsData: Project[] = [
   },
   {
     id: 320,
-    title: "ToadUI: Modular Interface & Component System",
+    title: "ToadUI: macOS-Inspired Chrome New Tab Extension",
     thumbnail: "https://github.com/ManishRShetty/ToadUI/raw/main/icons/SVG/logologo.svg",
-    description: "A clean, composable UI component and interaction library crafted with accessible primitives, atmospheric themes, and tactile motion.",
+    description: "A minimal, macOS-inspired Chrome New Tab extension featuring glassmorphic typography, live YouTube Music Dynamic Island integration, freely draggable shortcuts, and mood-based themes.",
     type: 'project',
     priority: 40,
-    stack: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "Design Systems"],
+    stack: ["Manifest V3", "JavaScript", "CSS3", "Chrome Extensions API", "Glassmorphism"],
     codeUrl: "https://github.com/ManishRShetty/ToadUI",
     caseStudy: {
-      role: "Creator & UI/UX Designer",
-      problem: "Building consistent, high-craft interfaces repeatedly requires standardized spacing, typography, theme modes, and motion primitives.",
-      solution: "Architected ToadUI with reusable layout primitives, atmospheric visual modes (mountain sunset/day, album-art mode), and accessible keyboard-first interactions.",
-      impact: "Accelerated UI prototyping and standardized visual hierarchy across modern web applications.",
+      role: "Creator & UI/UX Engineer",
+      problem: "Default browser New Tab pages are cluttered and static, lacking cohesive glassmorphic aesthetics, ambient media sync, and spatial customization.",
+      solution: "Built a Manifest V3 Chrome/Edge extension with a glassmorphic display clock (Esperano + custom font import), a Dynamic Island YouTube Music player via background/content scripts, album-art wallpaper ambience, a 24-hour sun-cycle mountain wallpaper, Mood Orientator, and free-form drag-and-drop Customize Mode.",
+      impact: "Delivers a zero-cloud, local-first desktop-grade New Tab experience with live YouTube Music controls and full spatial layout customization.",
       screenshots: [
-        "https://github.com/ManishRShetty/ToadUI/raw/main/assets/screenshots/mountain-sunset.jpg",
+        "https://github.com/ManishRShetty/ToadUI/raw/main/assets/screenshots/album-art-mode.jpg",
         "https://github.com/ManishRShetty/ToadUI/raw/main/assets/screenshots/mountain-day.jpg",
-        "https://github.com/ManishRShetty/ToadUI/raw/main/assets/screenshots/album-art-mode.jpg"
+        "https://github.com/ManishRShetty/ToadUI/raw/main/assets/screenshots/mountain-sunset.jpg"
       ]
     }
   },

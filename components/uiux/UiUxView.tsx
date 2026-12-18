@@ -52,7 +52,7 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
     match: 'toadui',
     rank: 4,
     category: 'Design Systems',
-    uxFocus: 'Composable component primitives, atmospheric theme modes & keyboard-first accessibility',
+    uxFocus: 'macOS-inspired glassmorphic New Tab extension with Dynamic Island YTM player, 24h sun cycle & draggable layout',
   },
   {
     match: 'trailbit',
