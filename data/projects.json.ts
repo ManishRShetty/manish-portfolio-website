@@ -711,18 +711,23 @@ export const projectsData: Project[] = [
   },
   {
     id: 340,
-    title: "Tulunadu Dairies: Brand & Commerce Experience",
-    thumbnail: "https://placehold.co/800x500/1C1C1E/FFFFFF?text=Tulunadu+Dairies",
-    description: "Led the main UI/UX architecture and design direction for Tulunadu Dairies, crafting a clean regional dairy storefront and product experience.",
+    title: "Tulunadu Diaries: Bilingual News & Editorial Portal",
+    thumbnail: "/projects/tulunadu-diaries/home.jpg",
+    description: "Led the main UI/UX architecture and frontend team for Tulunadu Diaries — a live bilingual (English/Kannada) regional news, culture, and campus journalism platform.",
     type: 'project',
     priority: 42,
-    stack: ["UI/UX Design", "Next.js", "Tailwind CSS", "Design Systems", "Responsive Web"],
+    stack: ["UI/UX Design", "Next.js", "Tailwind CSS", "Bilingual (EN/KN)", "Editorial Systems"],
+    liveDemoUrl: "https://tulunaddiaries.com/",
     caseStudy: {
-      role: "UI/UX & Frontend Lead — Tulunadu Dairies",
-      problem: "Regional dairy brands need a trustworthy, mobile-friendly digital presence to showcase fresh products, subscriptions, and local delivery.",
-      solution: "Led the UI/UX team to design the primary storefront, visual hierarchy, product discovery flows, and responsive customer touchpoints.",
-      impact: "Established a cohesive brand identity and streamlined customer navigation across desktop and mobile devices.",
-      screenshots: []
+      role: "UI/UX & Frontend Lead — Tulunadu Diaries",
+      problem: "Regional news portals often suffer from cluttered ad-heavy layouts, poor mobile readability, and clunky multi-language switching.",
+      solution: "Led the UI/UX team to craft a crisp dark/light editorial interface featuring a live breaking-news ticker, instant English/Kannada switching, Campus Direct stories, and Culture & Heritage curation.",
+      impact: "Shipped a fast, modern reading experience at tulunaddiaries.com with clear visual hierarchy across desktop and mobile.",
+      screenshots: [
+        "/projects/tulunadu-diaries/home.jpg",
+        "/projects/tulunadu-diaries/article.jpg",
+        "/projects/tulunadu-diaries/culture.jpg"
+      ]
     }
   }
 ];

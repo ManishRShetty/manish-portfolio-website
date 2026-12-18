@@ -50,10 +50,10 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
     uxFocus: 'Progressive disclosure, crisp typographic hierarchy & frictionless multi-step flows',
   },
   {
-    match: 'tulunadu dairies',
+    match: 'tulunadu diaries',
     rank: 4,
     category: 'Production & Client',
-    uxFocus: 'UI/UX & Frontend Lead — brand storefront, product discovery & mobile-first flows',
+    uxFocus: 'UI/UX & Frontend Lead — bilingual (EN/KN) editorial portal, dark/light themes & news discovery',
   },
   {
     match: 'tracelab',
