@@ -219,7 +219,7 @@ export const projectsData: Project[] = [
   {
     id: 110,
     title: "TraceLab: Shader-Accelerated Algorithm Visualizer",
-    thumbnail: "https://opengraph.githubassets.com/1/ManishRShetty/TraceLab",
+    thumbnail: "/projects/tracelab/home.jpg",
     description: "GPU-accelerated Northern Lights WebGL fragment shaders with interactive line-by-line algorithm execution and Gemini complexity reasoning.",
     type: 'project',
     priority: 13,
@@ -229,7 +229,11 @@ export const projectsData: Project[] = [
       problem: "DSA education tools are typically dry and visually detached from runtime execution mechanics and complexity proofs.",
       solution: "Built an interactive workbench tracing 10 sorting and searching algorithms with live pseudocode synchronization. Rendered GPU-accelerated background shaders using OGL WebGL and integrated Gemini for automated complexity proofs.",
       impact: "Achieved sub-60fps fluid visual rendering with contextual AI explanations for arbitrary execution states.",
-      screenshots: []
+      screenshots: [
+        "/projects/tracelab/home.jpg",
+        "/projects/tracelab/sorting.jpg",
+        "/projects/tracelab/searching.jpg"
+      ]
     }
   },
   {
