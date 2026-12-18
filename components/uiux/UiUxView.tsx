@@ -259,7 +259,7 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
             variants={itemBlurVariant}
             className="max-w-2xl mx-auto text-lg md:text-xl text-neutral-400 font-light leading-relaxed mb-10"
           >
-            A curated ranking of my UI/UX engineering work — spanning production consumer platforms
+            A curated showcase of my UI/UX engineering work — spanning production consumer platforms
             like{' '}
             <a
               href="https://mydblink.com/index.php/sparkorama/"
@@ -280,7 +280,7 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
               href="#uiux-projects"
               className="px-7 py-3.5 bg-white text-black rounded-full font-semibold text-sm tracking-tight hover:bg-neutral-200 transition-colors inline-flex items-center gap-2"
             >
-              <span>Explore Ranked Work ({rankedProjects.length})</span>
+              <span>Explore Projects ({rankedProjects.length})</span>
               <ArrowUpRight className="w-4 h-4" />
             </a>
             <a
@@ -395,7 +395,7 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
                 Curated From Portfolio Catalog
               </span>
               <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-white mt-2">
-                Ranked UI/UX Showcase
+                Selected UI/UX Work
               </h2>
             </div>
 
@@ -459,9 +459,6 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
                           'https://placehold.co/600x400/1C1C1E/3A3A3C?text=UI%2FUX+Preview';
                       }}
                     />
-                    <div className="absolute top-3 left-3 z-20 px-2.5 py-1 rounded-full bg-black/70 border border-white/10 backdrop-blur-md text-[11px] font-mono text-white">
-                      #{String(project.uiuxRank).padStart(2, '0')}
-                    </div>
                     <div className="absolute top-3 right-3 z-20 px-2.5 py-1 rounded-full bg-black/70 border border-white/10 backdrop-blur-md text-[10px] font-mono text-blue-400 uppercase tracking-wider">
                       {project.uiuxCategory}
                     </div>
