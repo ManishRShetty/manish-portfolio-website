@@ -38,22 +38,22 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
     uxFocus: 'Production consumer booking flows, mobile-first salon discovery & visual consistency (Internship)',
   },
   {
-    match: 'toadui',
+    match: 'tulunadu diaries',
     rank: 2,
+    category: 'Production & Client',
+    uxFocus: 'UI/UX & Frontend Lead — bilingual (EN/KN) editorial portal, dark/light themes & news discovery',
+  },
+  {
+    match: 'toadui',
+    rank: 3,
     category: 'Design Systems',
     uxFocus: 'Composable component primitives, atmospheric theme modes & keyboard-first accessibility',
   },
   {
     match: 'trailbit',
-    rank: 3,
+    rank: 4,
     category: 'Design Systems',
     uxFocus: 'Progressive disclosure, crisp typographic hierarchy & frictionless multi-step flows',
-  },
-  {
-    match: 'tulunadu diaries',
-    rank: 4,
-    category: 'Production & Client',
-    uxFocus: 'UI/UX & Frontend Lead — bilingual (EN/KN) editorial portal, dark/light themes & news discovery',
   },
   {
     match: 'tracelab',
