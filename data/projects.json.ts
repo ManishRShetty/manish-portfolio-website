@@ -714,18 +714,21 @@ export const projectsData: Project[] = [
   },
   {
     id: 330,
-    title: "Trailbit: Interactive Product & Experience Design",
-    thumbnail: "https://placehold.co/800x500/1C1C1E/FFFFFF?text=Trailbit",
-    description: "User-centric product interface focused on clarity, structured information hierarchy, and frictionless multi-step workflows.",
+    title: "Trailbit (In Development): 2D Exploration Game & HUD",
+    thumbnail: "/projects/trailbit/beach.jpg",
+    description: "Currently under development — crafting a glassmorphic game HUD, responsive mobile touch controls, and pixel-art exploration UI.",
     type: 'project',
     priority: 41,
-    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "UI/UX Design"],
+    stack: ["Next.js", "TypeScript", "HTML5 Canvas", "Tailwind CSS", "In Development"],
     caseStudy: {
-      role: "UI/UX & Product Engineer",
-      problem: "Data-dense product workflows often overwhelm users with cluttered navigation and unclear visual states.",
-      solution: "Designed a streamlined interface system emphasizing progressive disclosure, crisp typographic contrast, and responsive feedback states.",
-      impact: "Delivered an intuitive, high-contrast user experience that keeps complex workflows effortless to navigate.",
-      screenshots: []
+      role: "UI/UX & Game Interface Engineer (Work in Progress)",
+      problem: "Browser-based 2D exploration games often feel clunky across desktop and mobile due to cluttered HUDs and awkward touch controls.",
+      solution: "Designing a clean, glassmorphic HUD (location pill, hotbar inventory, pause menu) paired with an adaptive mobile D-pad and action buttons over pixel-art biomes like Sunlit Beach and Whispering Forest.",
+      impact: "Currently in active UI/UX development — iterating on responsive HUD ergonomics and biome transitions.",
+      screenshots: [
+        "/projects/trailbit/beach.jpg",
+        "/projects/trailbit/forest.jpg"
+      ]
     }
   },
   {

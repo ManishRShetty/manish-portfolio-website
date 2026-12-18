@@ -61,14 +61,8 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
     uxFocus: 'Gamified pixel-art trading adventure with interactive candlestick charts, contest arena & mentor UI',
   },
   {
-    match: 'trailbit',
-    rank: 6,
-    category: 'Design Systems',
-    uxFocus: 'Progressive disclosure, crisp typographic hierarchy & frictionless multi-step flows',
-  },
-  {
     match: 'campus spatial ai',
-    rank: 7,
+    rank: 6,
     category: 'Motion & WebGL',
     uxFocus: 'Interactive 3D React Three Fiber campus twin, Gemini Agentic Bridge & Apple-style Bento dashboard',
   },
@@ -123,9 +117,15 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
   // },
   {
     match: 'thaniya certificate',
-    rank: 12,
+    rank: 11,
     category: 'Interactive Apps',
     uxFocus: 'Split-pane credential studio with live LaTeX template editor & instant PDF preview',
+  },
+  {
+    match: 'trailbit',
+    rank: 12,
+    category: 'Interactive Apps',
+    uxFocus: 'Currently in development — glassmorphic 2D game HUD, hotbar & adaptive mobile touch controls',
   },
   // {
   //   match: 'foodfilm',
