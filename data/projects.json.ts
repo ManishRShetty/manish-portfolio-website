@@ -657,11 +657,11 @@ export const projectsData: Project[] = [
     type: 'project',
     priority: 39,
     stack: ["React", "Tailwind CSS", "UI/UX Design", "Responsive Web", "Design Systems"],
-    liveDemoUrl: "https://sparkorama.fr",
+    liveDemoUrl: "https://mydblink.com/index.php/sparkorama/",
     caseStudy: {
       role: "UI/UX & Frontend Engineering Intern — MyDBLink (Casablanca, Morocco)",
       problem: "Local salon and wellness discovery suffered from fragmented booking flows, inconsistent mobile layouts, and high drop-off rates.",
-      solution: "Designed and implemented responsive, mobile-first user interfaces for 24/7 appointment booking, SparkFluencer creator onboarding, owner registration, and promotional flows at sparkorama.fr.",
+      solution: "Designed and implemented responsive, mobile-first user interfaces for 24/7 appointment booking, SparkFluencer creator onboarding, owner registration, and promotional flows for Sparkorama.",
       impact: "Improved visual consistency across production web interfaces and delivered smoother mobile-first booking journeys for live users.",
       screenshots: [
         "/projects/sparkorama/hero.jpg",

@@ -257,12 +257,12 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
             A curated ranking of my UI/UX engineering work — spanning production consumer platforms
             like{' '}
             <a
-              href="https://sparkorama.fr"
+              href="https://mydblink.com/index.php/sparkorama/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white underline decoration-white/30 underline-offset-4 hover:decoration-blue-400 transition-colors"
             >
-              sparkorama.fr
+              Sparkorama
             </a>
             , composable design systems like ToadUI &amp; Trailbit, and WebGL/spatial experiences.
           </motion.p>
@@ -279,12 +279,12 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
               <ArrowUpRight className="w-4 h-4" />
             </a>
             <a
-              href="https://sparkorama.fr"
+              href="https://mydblink.com/index.php/sparkorama/"
               target="_blank"
               rel="noopener noreferrer"
               className="px-7 py-3.5 bg-white/5 border border-white/10 backdrop-blur-sm text-white rounded-full font-medium text-sm tracking-tight hover:bg-white/10 hover:border-white/30 transition-all inline-flex items-center gap-2"
             >
-              <span>Visit sparkorama.fr</span>
+              <span>View Sparkorama</span>
               <ExternalLink className="w-4 h-4 opacity-80" />
             </a>
           </motion.div>
@@ -335,7 +335,7 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
 
                   <p className="text-neutral-300 text-lg md:text-xl font-light leading-relaxed mb-8">
                     Engineered the consumer-facing beauty, spa, and salon booking experience for{' '}
-                    <span className="text-white font-normal">sparkorama.fr</span> under{' '}
+                    <span className="text-white font-normal">Sparkorama</span> under{' '}
                     <span className="text-white font-normal">MyDBLink (Casablanca, Morocco)</span>{' '}
                     — crafting 24/7 appointment flows, mobile-first layouts, and a consistent
                     production component system.
@@ -355,13 +355,13 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
 
                 <div className="flex flex-col sm:flex-row lg:flex-col gap-3.5 shrink-0">
                   <a
-                    href="https://sparkorama.fr"
+                    href="https://mydblink.com/index.php/sparkorama/"
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
                     className="px-7 py-3.5 bg-white text-black rounded-full font-semibold text-sm tracking-tight hover:bg-neutral-200 transition-colors inline-flex items-center justify-center gap-2 shadow-[0_0_30px_rgba(255,255,255,0.12)]"
                   >
-                    <span>Visit sparkorama.fr</span>
+                    <span>View Sparkorama</span>
                     <ExternalLink className="w-4 h-4" />
                   </a>
                   <button
