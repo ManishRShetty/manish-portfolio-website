@@ -652,18 +652,24 @@ export const projectsData: Project[] = [
   {
     id: 310,
     title: "Sparkorama: Beauty & Wellness Booking Platform",
-    thumbnail: "https://placehold.co/800x500/1C1C1E/FFFFFF?text=Sparkorama+UI%2FUX",
-    description: "Consumer-facing beauty, spa, and salon booking experience engineered during my remote UI/UX & Frontend internship.",
+    thumbnail: "/projects/sparkorama/hero.jpg",
+    description: "Consumer-facing beauty, spa, and salon booking experience engineered during my remote UI/UX & Frontend internship at MyDBLink (Casablanca, Morocco).",
     type: 'project',
     priority: 39,
     stack: ["React", "Tailwind CSS", "UI/UX Design", "Responsive Web", "Design Systems"],
     liveDemoUrl: "https://sparkorama.fr",
     caseStudy: {
-      role: "UI/UX & Frontend Engineering Intern",
+      role: "UI/UX & Frontend Engineering Intern — MyDBLink (Casablanca, Morocco)",
       problem: "Local salon and wellness discovery suffered from fragmented booking flows, inconsistent mobile layouts, and high drop-off rates.",
-      solution: "Designed and implemented responsive, mobile-first user interfaces for 24/7 appointment booking, service discovery, and promotional deal flows at sparkorama.fr.",
+      solution: "Designed and implemented responsive, mobile-first user interfaces for 24/7 appointment booking, SparkFluencer creator onboarding, owner registration, and promotional flows at sparkorama.fr.",
       impact: "Improved visual consistency across production web interfaces and delivered smoother mobile-first booking journeys for live users.",
-      screenshots: []
+      screenshots: [
+        "/projects/sparkorama/hero.jpg",
+        "/projects/sparkorama/cards.jpg",
+        "/projects/sparkorama/sparkfluencer.jpg",
+        "/projects/sparkorama/onboarding.jpg",
+        "/projects/sparkorama/footer.jpg"
+      ]
     }
   },
   {
