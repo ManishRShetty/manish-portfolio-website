@@ -21,7 +21,7 @@ const UIUX_INCLUDE_MATCHES = [
   'webp wizard',
   'candlecrush',
   'atlast',
-  'aqualedger',
+  // 'aqualedger',
 ];
 
 export default function UiUxPage() {

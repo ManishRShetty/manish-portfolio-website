@@ -115,12 +115,12 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
   //   category: 'Motion & WebGL',
   //   uxFocus: 'WebRTC AR spatial annotation overlays & multi-window digital twin telemetry',
   // },
-  {
-    match: 'aqualedger',
-    rank: 11,
-    category: 'Interactive Apps',
-    uxFocus: 'Offline-first coastal PWA prototype designed for low-connectivity field usability',
-  },
+  // {
+  //   match: 'aqualedger',
+  //   rank: 99,
+  //   category: 'Interactive Apps',
+  //   uxFocus: 'Offline-first coastal PWA prototype designed for low-connectivity field usability',
+  // },
   {
     match: 'thaniya certificate',
     rank: 12,
