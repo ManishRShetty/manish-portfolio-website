@@ -279,8 +279,8 @@ export const projectsData: Project[] = [
       solution: "Constructed an in-browser compression pipeline using Web Workers and HTML5 Canvas. Integrated Google Gemini Vision to evaluate image content and parameterize compression quality, packaging outputs via JSZip.",
       impact: "Zero server storage overhead, instant batch processing, and measurable reductions in web asset footprints.",
       screenshots: [
-        "/projects/webpwizard/Screenshot1.webp",
-        "/projects/webpwizard/Screenshot2.webp"
+        "/projects/webpwizard/v2-hero.jpg",
+        "/projects/webpwizard/v2-compression.jpg"
       ]
     }
   },
