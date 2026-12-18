@@ -49,13 +49,25 @@ const ProjectCard: React.FC<{ project: Project; onClick?: (project: Project) => 
       className="group relative flex flex-col bg-[#080808] border border-white/5 rounded-3xl overflow-hidden hover:border-white/10 transition-colors duration-500 cursor-pointer"
       onClick={() => onClick?.(project)}
     >
-      <div className="relative aspect-video overflow-hidden">
-        <div className="absolute inset-0 bg-neutral-800 animate-pulse" />
+      <div
+        className={`relative aspect-video overflow-hidden ${
+          project.thumbnail.toLowerCase().endsWith('.svg')
+            ? 'bg-black flex items-center justify-center p-10'
+            : ''
+        }`}
+      >
+        {!project.thumbnail.toLowerCase().endsWith('.svg') && (
+          <div className="absolute inset-0 bg-neutral-800 animate-pulse" />
+        )}
         <img
           src={project.thumbnail}
           alt={project.title}
           loading="lazy"
-          className="relative z-10 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+          className={`relative z-10 transition-transform duration-700 ease-out group-hover:scale-105 ${
+            project.thumbnail.toLowerCase().endsWith('.svg')
+              ? 'max-h-24 w-auto object-contain'
+              : 'w-full h-full object-cover'
+          }`}
           onError={(e) => (e.currentTarget.src = 'https://placehold.co/600x400/1C1C1E/3A3A3C?text=Project+Preview')}
         />
         {project.logo && (

@@ -8,7 +8,7 @@ export const dynamic = 'force-dynamic';
 export const metadata: Metadata = {
   title: 'UI/UX & Product Design | Manish R Shetty',
   description:
-    'Curated UI/UX engineering showcase featuring Sparkorama, Arena, Tode UI, Trailbit, TraceLab, and interactive design systems built by Manish R Shetty.',
+    'Curated UI/UX engineering showcase featuring Sparkorama, Arena, ToadUI, Trailbit, TraceLab, and interactive design systems built by Manish R Shetty.',
 };
 
 export default async function UiUxPage() {

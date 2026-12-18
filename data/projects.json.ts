@@ -668,18 +668,23 @@ export const projectsData: Project[] = [
   },
   {
     id: 320,
-    title: "Tode UI: Modular Interface & Component System",
-    thumbnail: "https://placehold.co/800x500/1C1C1E/FFFFFF?text=Tode+UI",
-    description: "A clean, composable UI component and interaction library crafted with accessible primitives, dark-mode tokens, and tactile motion.",
+    title: "ToadUI: Modular Interface & Component System",
+    thumbnail: "https://github.com/ManishRShetty/ToadUI/raw/main/icons/SVG/logologo.svg",
+    description: "A clean, composable UI component and interaction library crafted with accessible primitives, atmospheric themes, and tactile motion.",
     type: 'project',
     priority: 40,
     stack: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "Design Systems"],
+    codeUrl: "https://github.com/ManishRShetty/ToadUI",
     caseStudy: {
       role: "Creator & UI/UX Designer",
-      problem: "Building consistent, high-craft dark interfaces repeatedly requires standardized spacing, typography, and motion primitives.",
-      solution: "Architected Tode UI with reusable layout primitives, accessible keyboard-first interactions, and consistent visual tokens.",
+      problem: "Building consistent, high-craft interfaces repeatedly requires standardized spacing, typography, theme modes, and motion primitives.",
+      solution: "Architected ToadUI with reusable layout primitives, atmospheric visual modes (mountain sunset/day, album-art mode), and accessible keyboard-first interactions.",
       impact: "Accelerated UI prototyping and standardized visual hierarchy across modern web applications.",
-      screenshots: []
+      screenshots: [
+        "https://github.com/ManishRShetty/ToadUI/raw/main/assets/screenshots/mountain-sunset.jpg",
+        "https://github.com/ManishRShetty/ToadUI/raw/main/assets/screenshots/mountain-day.jpg",
+        "https://github.com/ManishRShetty/ToadUI/raw/main/assets/screenshots/album-art-mode.jpg"
+      ]
     }
   },
   {

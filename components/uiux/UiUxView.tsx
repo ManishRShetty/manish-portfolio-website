@@ -38,10 +38,10 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
     uxFocus: 'Production consumer booking flows, mobile-first salon discovery & visual consistency (Internship)',
   },
   {
-    match: 'tode ui',
+    match: 'toadui',
     rank: 2,
     category: 'Design Systems',
-    uxFocus: 'Composable component primitives, dark-mode tokens & keyboard-first accessibility',
+    uxFocus: 'Composable component primitives, atmospheric theme modes & keyboard-first accessibility',
   },
   {
     match: 'trailbit',
@@ -264,7 +264,7 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
             >
               sparkorama.fr
             </a>
-            , composable design systems like Tode UI &amp; Trailbit, and WebGL/spatial experiences.
+            , composable design systems like ToadUI &amp; Trailbit, and WebGL/spatial experiences.
           </motion.p>
 
           <motion.div
@@ -304,31 +304,48 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
             <motion.div
               variants={itemBlurVariant}
               onClick={() => openModal(sparkoramaProject)}
-              className="group relative rounded-[2rem] bg-[#080808] border border-white/10 hover:border-white/20 p-8 md:p-12 overflow-hidden cursor-pointer transition-colors shadow-2xl"
+              className="group relative rounded-[2.25rem] bg-gradient-to-b from-[#111113] to-[#080809] border border-white/[0.08] hover:border-white/20 p-8 sm:p-12 md:p-16 overflow-hidden cursor-pointer transition-all duration-500 shadow-[0_30px_100px_rgba(0,0,0,0.8)]"
             >
               <div
-                className="absolute top-0 right-0 w-72 h-72 bg-blue-600/10 rounded-full blur-[90px] pointer-events-none"
+                className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/20 to-transparent pointer-events-none"
                 aria-hidden="true"
               />
-              <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+              <div
+                className="absolute -top-24 right-0 w-96 h-96 bg-blue-500/10 rounded-full blur-[120px] pointer-events-none"
+                aria-hidden="true"
+              />
+              <div className="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-10 lg:gap-14">
                 <div className="max-w-2xl">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[11px] font-mono uppercase tracking-wider mb-4">
-                    <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                    <span>Internship Production Work · #1 Ranked</span>
+                  {/* Apple-style Eyebrow & Company Highlight */}
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-2 mb-6">
+                    <span className="text-xs font-mono uppercase tracking-[0.2em] text-neutral-400">
+                      Production Internship
+                    </span>
+                    <span className="text-neutral-700" aria-hidden="true">
+                      /
+                    </span>
+                    <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/[0.06] border border-white/15 text-xs sm:text-sm font-medium text-white tracking-tight">
+                      MyDBLink · Casablanca, Morocco
+                    </span>
                   </div>
-                  <h2 className="text-3xl md:text-4xl font-bold tracking-tight text-white mb-3 group-hover:text-blue-400 transition-colors">
+
+                  <h2 className="text-4xl sm:text-5xl md:text-[3.25rem] font-bold tracking-tighter leading-[1.06] text-transparent bg-clip-text bg-gradient-to-b from-white via-white to-white/75 mb-5">
                     {sparkoramaProject.title}
                   </h2>
-                  <p className="text-neutral-300 text-base leading-relaxed mb-6">
-                    {sparkoramaProject.description} Built during my remote UI/UX &amp; Frontend
-                    internship, focusing on 24/7 salon booking flows, mobile responsiveness, and
-                    consistent component architecture.
+
+                  <p className="text-neutral-300 text-lg md:text-xl font-light leading-relaxed mb-8">
+                    Engineered the consumer-facing beauty, spa, and salon booking experience for{' '}
+                    <span className="text-white font-normal">sparkorama.fr</span> under{' '}
+                    <span className="text-white font-normal">MyDBLink (Casablanca, Morocco)</span>{' '}
+                    — crafting 24/7 appointment flows, mobile-first layouts, and a consistent
+                    production component system.
                   </p>
+
                   <div className="flex flex-wrap gap-2">
                     {sparkoramaProject.stack.map((tech) => (
                       <span
                         key={tech}
-                        className="px-3 py-1 bg-white/5 border border-white/5 rounded-full text-[11px] font-medium text-neutral-300"
+                        className="px-3.5 py-1.5 bg-white/[0.04] border border-white/[0.07] rounded-full text-xs font-medium text-neutral-300"
                       >
                         {tech}
                       </span>
@@ -336,15 +353,15 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
                   </div>
                 </div>
 
-                <div className="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
+                <div className="flex flex-col sm:flex-row lg:flex-col gap-3.5 shrink-0">
                   <a
                     href="https://sparkorama.fr"
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => e.stopPropagation()}
-                    className="px-6 py-3 bg-white text-black rounded-full font-semibold text-sm hover:bg-neutral-200 transition-colors inline-flex items-center justify-center gap-2"
+                    className="px-7 py-3.5 bg-white text-black rounded-full font-semibold text-sm tracking-tight hover:bg-neutral-200 transition-colors inline-flex items-center justify-center gap-2 shadow-[0_0_30px_rgba(255,255,255,0.12)]"
                   >
-                    <span>Live Site (sparkorama.fr)</span>
+                    <span>Visit sparkorama.fr</span>
                     <ExternalLink className="w-4 h-4" />
                   </a>
                   <button
@@ -353,9 +370,9 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
                       e.stopPropagation();
                       openModal(sparkoramaProject);
                     }}
-                    className="px-6 py-3 bg-white/5 border border-white/10 text-white rounded-full font-medium text-sm hover:bg-white/10 transition-colors"
+                    className="px-7 py-3.5 bg-white/[0.05] border border-white/15 text-white rounded-full font-medium text-sm tracking-tight hover:bg-white/10 hover:border-white/30 transition-all"
                   >
-                    Read UI/UX Case Study
+                    Read Case Study
                   </button>
                 </div>
               </div>
@@ -416,12 +433,22 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
                   className="group relative flex flex-col bg-[#080808] border border-white/5 rounded-3xl overflow-hidden hover:border-white/15 transition-colors duration-500 cursor-pointer"
                 >
                   {/* Thumbnail */}
-                  <div className="relative aspect-video overflow-hidden bg-neutral-900">
+                  <div
+                    className={`relative aspect-video overflow-hidden ${
+                      project.thumbnail.toLowerCase().endsWith('.svg')
+                        ? 'bg-black flex items-center justify-center p-10'
+                        : 'bg-neutral-900'
+                    }`}
+                  >
                     <img
                       src={project.thumbnail}
                       alt={project.title}
                       loading="lazy"
-                      className="relative z-10 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                      className={`relative z-10 transition-transform duration-700 ease-out group-hover:scale-105 ${
+                        project.thumbnail.toLowerCase().endsWith('.svg')
+                          ? 'max-h-24 w-auto object-contain'
+                          : 'w-full h-full object-cover'
+                      }`}
                       onError={(e) => {
                         e.currentTarget.src =
                           'https://placehold.co/600x400/1C1C1E/3A3A3C?text=UI%2FUX+Preview';
