@@ -648,5 +648,54 @@ export const projectsData: Project[] = [
       impact: "Served as the primary digital brand presence for Thaniya Technologies.",
       screenshots: []
     }
+  },
+  {
+    id: 310,
+    title: "Sparkorama: Beauty & Wellness Booking Platform",
+    thumbnail: "https://placehold.co/800x500/1C1C1E/FFFFFF?text=Sparkorama+UI%2FUX",
+    description: "Consumer-facing beauty, spa, and salon booking experience engineered during my remote UI/UX & Frontend internship.",
+    type: 'project',
+    priority: 39,
+    stack: ["React", "Tailwind CSS", "UI/UX Design", "Responsive Web", "Design Systems"],
+    liveDemoUrl: "https://sparkorama.fr",
+    caseStudy: {
+      role: "UI/UX & Frontend Engineering Intern",
+      problem: "Local salon and wellness discovery suffered from fragmented booking flows, inconsistent mobile layouts, and high drop-off rates.",
+      solution: "Designed and implemented responsive, mobile-first user interfaces for 24/7 appointment booking, service discovery, and promotional deal flows at sparkorama.fr.",
+      impact: "Improved visual consistency across production web interfaces and delivered smoother mobile-first booking journeys for live users.",
+      screenshots: []
+    }
+  },
+  {
+    id: 320,
+    title: "Tode UI: Modular Interface & Component System",
+    thumbnail: "https://placehold.co/800x500/1C1C1E/FFFFFF?text=Tode+UI",
+    description: "A clean, composable UI component and interaction library crafted with accessible primitives, dark-mode tokens, and tactile motion.",
+    type: 'project',
+    priority: 40,
+    stack: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", "Design Systems"],
+    caseStudy: {
+      role: "Creator & UI/UX Designer",
+      problem: "Building consistent, high-craft dark interfaces repeatedly requires standardized spacing, typography, and motion primitives.",
+      solution: "Architected Tode UI with reusable layout primitives, accessible keyboard-first interactions, and consistent visual tokens.",
+      impact: "Accelerated UI prototyping and standardized visual hierarchy across modern web applications.",
+      screenshots: []
+    }
+  },
+  {
+    id: 330,
+    title: "Trailbit: Interactive Product & Experience Design",
+    thumbnail: "https://placehold.co/800x500/1C1C1E/FFFFFF?text=Trailbit",
+    description: "User-centric product interface focused on clarity, structured information hierarchy, and frictionless multi-step workflows.",
+    type: 'project',
+    priority: 41,
+    stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "UI/UX Design"],
+    caseStudy: {
+      role: "UI/UX & Product Engineer",
+      problem: "Data-dense product workflows often overwhelm users with cluttered navigation and unclear visual states.",
+      solution: "Designed a streamlined interface system emphasizing progressive disclosure, crisp typographic contrast, and responsive feedback states.",
+      impact: "Delivered an intuitive, high-contrast user experience that keeps complex workflows effortless to navigate.",
+      screenshots: []
+    }
   }
 ];
