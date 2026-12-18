@@ -104,8 +104,8 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
   {
     match: 'aqualedger',
     rank: 12,
-    category: 'Production & Client',
-    uxFocus: 'Offline-first coastal PWA UX designed for low-connectivity field usability',
+    category: 'Interactive Apps',
+    uxFocus: 'Offline-first coastal PWA prototype designed for low-connectivity field usability',
   },
   {
     match: 'thaniya brand portfolio',
@@ -116,8 +116,8 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
   {
     match: 'foodfilm',
     rank: 14,
-    category: 'Production & Client',
-    uxFocus: 'Editorial typography and responsive festival schedule experience',
+    category: 'Interactive Apps',
+    uxFocus: 'Editorial typography and responsive event schedule concept',
   },
   {
     match: 'arena',
