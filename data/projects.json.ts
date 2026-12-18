@@ -336,7 +336,7 @@ export const projectsData: Project[] = [
   {
     id: 11,
     title: "CandleCrush: Server-Authoritative Trading Simulator",
-    thumbnail: "/projects/candlecrush/candlecrushcover.webp",
+    thumbnail: "/projects/candlecrush/trading-valley.jpg",
     description: "Gamified technical analysis simulator featuring server-authoritative balance locks and simulated market execution.",
     type: 'project',
     priority: 20,
@@ -348,8 +348,11 @@ export const projectsData: Project[] = [
       solution: "Constructed an Express and TypeScript backend validating order execution, locking balance deductions, and streaming simulated market ticks to a pixel-art React interface.",
       impact: "Delivered deterministic trade execution with zero balance drift across hundreds of active student training sessions.",
       screenshots: [
-        "/projects/candlecrush/candle1.webp",
-        "/projects/candlecrush/candle2.webp"
+        "/projects/candlecrush/trading-valley.jpg",
+        "/projects/candlecrush/chart.png",
+        "/projects/candlecrush/tutorial.jpg",
+        "/projects/candlecrush/contest.jpg",
+        "/projects/candlecrush/leaderboard.png"
       ]
     }
   },

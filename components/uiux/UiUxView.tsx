@@ -55,20 +55,26 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
     uxFocus: 'macOS-inspired glassmorphic New Tab extension with Dynamic Island YTM player, 24h sun cycle & draggable layout',
   },
   {
-    match: 'trailbit',
+    match: 'candlecrush',
     rank: 5,
+    category: 'Interactive Apps',
+    uxFocus: 'Gamified pixel-art trading adventure with interactive candlestick charts, contest arena & mentor UI',
+  },
+  {
+    match: 'trailbit',
+    rank: 6,
     category: 'Design Systems',
     uxFocus: 'Progressive disclosure, crisp typographic hierarchy & frictionless multi-step flows',
   },
   {
     match: 'campus spatial ai',
-    rank: 6,
+    rank: 7,
     category: 'Motion & WebGL',
     uxFocus: 'Interactive 3D React Three Fiber campus twin, Gemini Agentic Bridge & Apple-style Bento dashboard',
   },
   {
     match: 'tracelab',
-    rank: 7,
+    rank: 8,
     category: 'Motion & WebGL',
     uxFocus: 'OGL WebGL Aurora fragment shaders & synchronized live algorithm tracing',
   },
@@ -81,15 +87,9 @@ const UIUX_RANKING_RULES: UiUxRule[] = [
   // },
   {
     match: 'webp wizard',
-    rank: 8,
-    category: 'Interactive Apps',
-    uxFocus: 'Zero-upload drag-and-drop media studio with real-time visual compression feedback',
-  },
-  {
-    match: 'candlecrush',
     rank: 9,
     category: 'Interactive Apps',
-    uxFocus: 'Gamified financial chart interface with responsive feedback & pixel-art flair',
+    uxFocus: 'Zero-upload drag-and-drop media studio with real-time visual compression feedback',
   },
   // {
   //   match: 'yearbook generator',
