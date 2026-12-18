@@ -6,11 +6,7 @@ import {
   ArrowUpRight,
   ExternalLink,
   Github,
-  Layers,
   Sparkles,
-  Smartphone,
-  Cpu,
-  MousePointerClick,
 } from 'lucide-react';
 import { CaseStudyModal } from '@/components/CaseStudyModal';
 import type { Project } from '@/types';
@@ -139,33 +135,6 @@ const CATEGORIES: UiUxCategory[] = [
   'Design Systems',
   'Motion & WebGL',
   'Interactive Apps',
-];
-
-const PILLARS = [
-  {
-    icon: Layers,
-    title: 'Design Systems & Tokens',
-    description:
-      'Consistent dark-mode surfaces (#080808 / #1C1C1E), hairline borders, and Satoshi typographic scales.',
-  },
-  {
-    icon: MousePointerClick,
-    title: 'Spring Motion Physics',
-    description:
-      'Tactile Framer Motion springs and signature blur-in reveals that make interfaces feel physical and responsive.',
-  },
-  {
-    icon: Cpu,
-    title: 'WebGL & Spatial Interfaces',
-    description:
-      'GPU fragment shaders (OGL), Three.js / WebXR classrooms, and interactive geospatial command centers.',
-  },
-  {
-    icon: Smartphone,
-    title: 'Production Consumer UX',
-    description:
-      'Shipped real-world mobile-first flows for live users, including Sparkorama (sparkorama.fr) during my internship.',
-  },
 ];
 
 const springPhysics = { type: 'spring', stiffness: 100, damping: 20 } as const;
@@ -322,39 +291,9 @@ export const UiUxView: React.FC<UiUxViewProps> = ({ initialProjects }) => {
         </motion.div>
       </section>
 
-      {/* Design Pillars */}
-      <section className="py-12 px-6 border-t border-neutral-900">
-        <motion.div
-          className="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: '-80px' }}
-        >
-          {PILLARS.map((pillar) => {
-            const Icon = pillar.icon;
-            return (
-              <motion.div
-                key={pillar.title}
-                variants={itemBlurVariant}
-                className="bg-[#080808] border border-white/5 rounded-2xl p-6 hover:border-white/10 transition-colors"
-              >
-                <div className="w-10 h-10 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-blue-400 mb-4">
-                  <Icon className="w-5 h-5" />
-                </div>
-                <h2 className="text-base font-semibold text-white tracking-tight mb-2">
-                  {pillar.title}
-                </h2>
-                <p className="text-sm text-neutral-400 leading-relaxed">{pillar.description}</p>
-              </motion.div>
-            );
-          })}
-        </motion.div>
-      </section>
-
       {/* Internship Spotlight: Sparkorama */}
       {sparkoramaProject && (
-        <section className="py-16 px-6">
+        <section className="py-16 px-6 border-t border-neutral-900">
           <motion.div
             className="max-w-6xl mx-auto"
             initial="hidden"
