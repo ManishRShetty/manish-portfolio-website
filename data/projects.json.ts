@@ -708,5 +708,21 @@ export const projectsData: Project[] = [
       impact: "Delivered an intuitive, high-contrast user experience that keeps complex workflows effortless to navigate.",
       screenshots: []
     }
+  },
+  {
+    id: 340,
+    title: "Tulunadu Dairies: Brand & Commerce Experience",
+    thumbnail: "https://placehold.co/800x500/1C1C1E/FFFFFF?text=Tulunadu+Dairies",
+    description: "Led the main UI/UX architecture and design direction for Tulunadu Dairies, crafting a clean regional dairy storefront and product experience.",
+    type: 'project',
+    priority: 42,
+    stack: ["UI/UX Design", "Next.js", "Tailwind CSS", "Design Systems", "Responsive Web"],
+    caseStudy: {
+      role: "UI/UX & Frontend Lead — Tulunadu Dairies",
+      problem: "Regional dairy brands need a trustworthy, mobile-friendly digital presence to showcase fresh products, subscriptions, and local delivery.",
+      solution: "Led the UI/UX team to design the primary storefront, visual hierarchy, product discovery flows, and responsive customer touchpoints.",
+      impact: "Established a cohesive brand identity and streamlined customer navigation across desktop and mobile devices.",
+      screenshots: []
+    }
   }
 ];
