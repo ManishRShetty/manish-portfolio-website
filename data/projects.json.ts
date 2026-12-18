@@ -730,5 +730,21 @@ export const projectsData: Project[] = [
         "/projects/tulunadu-diaries/culture.jpg"
       ]
     }
+  },
+  {
+    id: 350,
+    title: "Campus Spatial AI: 3D Agentic Campus Management",
+    thumbnail: "/projects/campus-spatial-ai/cover.jpg",
+    description: "AI-powered campus management platform where students report issues via natural language and track them on an interactive 3D React Three Fiber campus twin.",
+    type: 'project',
+    priority: 43,
+    stack: ["Next.js 14", "React Three Fiber", "Three.js", "Supabase", "Gemini AI", "Framer Motion", "Tailwind CSS"],
+    caseStudy: {
+      role: "Full-Stack & 3D UI/UX Architect",
+      problem: "Traditionally, reporting campus issues (like water leaks or broken lab equipment) requires navigating clunky portals, selecting categories manually, and hoping tickets reach the right department.",
+      solution: "Architected the Next.js full-stack application, built the interactive 3D campus interface with React Three Fiber, integrated the Gemini Agentic AI triage pipeline for auto-categorization, and designed the Apple-style glassmorphic Bento dashboard synced in real time via Supabase.",
+      impact: "Turns natural language requests into physical 3D markers routed directly to the right department, enabling facility managers to spot issue clusters and resolve tickets live.",
+      screenshots: ["/projects/campus-spatial-ai/cover.jpg"]
+    }
   }
 ];

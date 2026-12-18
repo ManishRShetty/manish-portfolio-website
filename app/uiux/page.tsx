@@ -15,6 +15,7 @@ const UIUX_INCLUDE_MATCHES = [
   'thaniya',
   'toadui',
   'trailbit',
+  'campus spatial ai',
   'tracelab',
   'webp wizard',
   'candlecrush',
